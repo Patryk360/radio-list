@@ -1,13 +1,390 @@
 [
-    { "name": "VOX FM", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/vox-fm" },
-    { "name": "ESKA ROCK", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-rock" },
-    { "name": "ESKA WARSZAWA", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-warszawa" },
-    { "name": "ESKA POZNAŃ", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-poznan" },
-    { "name": "ESKA IMPRESKA", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-impreska" },
-    { "name": "ESKA RZESZÓW", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-rzeszow" },
-    { "name": "ESKA GORĄCA 20", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-goraca-20" },
-    { "name": "ESKA ŚLĄSK", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-slask" },
-    { "name": "SUPERNOVA WARSZAWA", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/supernova-warszawa" },
-    { "name": "RADIO PLUS LUBLIN", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/radio-plus-lublin" },
-    { "name": "ESKA GORĄCA 100", "url": "https://pldm.ml/radio?url=https://www.eskago.pl/radio/eska-goraca-100" }
+    {
+        "name": "VOX FM",
+        "url": "https://ic2.smcdn.pl/3990-1.mp3"
+    },
+    {
+        "name": "ESKA ROCK",
+        "url": "https://ic1.smcdn.pl/5990-1.mp3"
+    },
+    {
+        "name": "ESKA WARSZAWA",
+        "url": "https://ic1.smcdn.pl/2380-1.mp3"
+    },
+    {
+        "name": "ESKA POZNAŃ",
+        "url": "https://ic2.smcdn.pl/2140-1.mp3"
+    },
+    {
+        "name": "ESKA IMPRESKA",
+        "url": "https://ic1.smcdn.pl/6030-1.mp3"
+    },
+    {
+        "name": "ESKA RZESZÓW",
+        "url": "https://ic2.smcdn.pl/2240-1.mp3"
+    },
+    {
+        "name": "ESKA GORĄCA 20",
+        "url": "https://ic2.smcdn.pl/6130-1.mp3"
+    },
+    {
+        "name": "ESKA ŚLĄSK",
+        "url": "https://ic2.smcdn.pl/2220-1.mp3"
+    },
+    {
+        "name": "SUPERNOVA WARSZAWA",
+        "url": "https://ic1.smcdn.pl/1070-2.aac"
+    },
+    {
+        "name": "RADIO PLUS LUBLIN",
+        "url": "https://ic2.smcdn.pl/4130-1.mp3"
+    },
+    {
+        "name": "ESKA GORĄCA 100",
+        "url": "https://ic1.smcdn.pl/6120-1.mp3"
+    },
+    {
+        "name": "RMF FM",
+        "url": "https://rs101-krk.rmfstream.pl/rmf_fm"
+    },
+    {
+        "name": "RMF MAXX",
+        "url": "https://rs103-krk-cyfronet.rmfstream.pl/rmf_maxxx"
+    },
+    {
+        "name": "RMF Polskie Przeboje",
+        "url": "http://195.150.20.8/PPRZEBOJE"
+    },
+    {
+        "name": "RMF 90s",
+        "url": "http://31.192.216.7/90S"
+    },
+    {
+        "name": "RMF 80s",
+        "url": "http://195.150.20.9/80S"
+    },
+    {
+        "name": "RMF Dance",
+        "url": "http://31.192.216.10/DANCE"
+    },
+    {
+        "name": "RMF Hip Hop",
+        "url": "http://195.150.20.8/HIPHOP"
+    },
+    {
+        "name": "RMF Ballady",
+        "url": "http://195.150.20.7/NOSTALGIA"
+    },
+    {
+        "name": "RMF PRL",
+        "url": "http://195.150.20.8/PRL"
+    },
+    {
+        "name": "Radio ZET",
+        "url": "https://zt01.cdn.eurozet.pl/zet-net.mp3"
+    },
+    {
+        "name": "Chillizet",
+        "url": "https://ch.cdn.eurozet.pl/chi-net.mp3"
+    },
+    {
+        "name": "Meloradio",
+        "url": "https://ml02.cdn.eurozet.pl/mel-wro.mp3"
+    },
+    {
+        "name": "Antyradio",
+        "url": "https://an.cdn.eurozet.pl/ant-web.mp3"
+    },
+    {
+        "name": "Radio Plus Warszawa",
+        "url": "https://pl02.cdn.eurozet.pl/plu-waw.mp3"
+    },
+    {
+        "name": "TOK FM",
+        "url": "https://radiostream.pl/tuba10-1.mp3"
+    },
+    {
+        "name": "Rock Radio",
+        "url": "https://radiostream.pl/tuba8-1.mp3"
+    },
+    {
+        "name": "Złote Przeboje",
+        "url": "https://radiostream.pl/tuba9-1.mp3"
+    },
+    {
+        "name": "Radio Pogoda Warszawa",
+        "url": "http://stream13.radioagora.pl/tuba38-1.mp3"
+    },
+    {
+        "name": "Radio 357",
+        "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0"
+    },
+    {
+        "name": "Radio Nowy Świat",
+        "url": "https://go-audio.toya.net.pl/63214"
+    },
+    {
+        "name": "ESKA Kraków",
+        "url": "https://ic1.smcdn.pl/2070-1.mp3"
+    },
+    {
+        "name": "ESKA Do Pracy",
+        "url": "https://waw.ic.smcdn.pl/6140-1.mp3"
+    },
+    {
+        "name": "SuperNova Rock",
+        "url": "https://waw.ic.smcdn.pl/6090-1.mp3"
+    },
+    {
+        "name": "Radio Szczecin",
+        "url": "http://stream4.nadaje.com:11986/prs"
+    },
+    {
+        "name": "Radio Gdańsk",
+        "url": "http://stream.task.gda.pl:8000/rg1"
+    },
+    {
+        "name": "Radio Kraków",
+        "url": "http://stream3.nadaje.com:9116/radiokrakow"
+    },
+    {
+        "name": "Radio Katowice",
+        "url": "http://stream4.nadaje.com:9212/radiokatowice"
+    },
+    {
+        "name": "Radio Wrocław",
+        "url": "http://stream4.nadaje.com:9240/prw"
+    },
+    {
+        "name": "Radio Wnet",
+        "url": "http://audio.radiownet.pl:8000/stream"
+    },
+    {
+        "name": "Radio Maryja",
+        "url": "http://198.50.238.178:5946/stream"
+    },
+    {
+        "name": "Radio FEST",
+        "url": "https://play.radiofest.pl:8443/fest"
+    },
+    {
+        "name": "Radioparty.pl",
+        "url": "http://s7.radioparty.pl:8000/"
+    },
+    {
+        "name": "Radioparty.pl House Party",
+        "url": "http://house.radioparty.pl:8010/"
+    },
+    {
+        "name": "Radioparty.pl Energy 2000",
+        "url": "http://energy2000.radioparty.pl:8005/"
+    },
+    {
+        "name": "SmoothJazz.com.pl",
+        "url": "https://bcast.vigormultimedia.com:48888/sjcompl320mp3"
+    },
+    {
+        "name": "RMF Classic",
+        "url": "https://rs203-krk.rmfstream.pl/rmf_classic"
+    },
+    {
+        "name": "RMF24",
+        "url": "https://rs201-krk.rmfstream.pl/RMF24"
+    },
+    {
+        "name": "Radio Kampus",
+        "url": "https://stream.radiokampus.fm/kampus"
+    },
+    {
+        "name": "Muzo.fm",
+        "url": "https://stream.rcs.revma.com/1nnezw8qz7zuv"
+    },
+    {
+        "name": "Radio Silesia",
+        "url": "https://s1.slotex.pl:7350/stream/1/?sid=1"
+    },
+    {
+        "name": "Capital FM London (UK)",
+        "url": "http://media-ice.musicradio.com/CapitalMP3"
+    },
+    {
+        "name": "Heart London (UK)",
+        "url": "http://ice-the.musicradio.com/HeartLondonMP3"
+    },
+    {
+        "name": "Smooth Radio UK",
+        "url": "http://media-ice.musicradio.com/SmoothUKMP3"
+    },
+    {
+        "name": "Classic FM (UK)",
+        "url": "http://media-ice.musicradio.com/ClassicFMMP3"
+    },
+    {
+        "name": "Classic FM Calm (UK)",
+        "url": "https://media-ice.musicradio.com/ClassicFMCalmMP3"
+    },
+    {
+        "name": "LBC Radio (UK)",
+        "url": "http://media-sov.musicradio.com/LBC973MP3Low"
+    },
+    {
+        "name": "Radio Caroline (UK)",
+        "url": "http://sc6.radiocaroline.net:8040/;stream.mp3"
+    },
+    {
+        "name": "Radio Caroline Flashback (UK)",
+        "url": "http://sc2.radiocaroline.net:10558/;"
+    },
+    {
+        "name": "SomaFM Groove Salad (US)",
+        "url": "https://ice4.somafm.com/groovesalad-128-mp3"
+    },
+    {
+        "name": "SomaFM Secret Agent (US)",
+        "url": "https://ice6.somafm.com/secretagent-128-mp3"
+    },
+    {
+        "name": "SomaFM Underground 80s (US)",
+        "url": "https://ice6.somafm.com/u80s-128-mp3"
+    },
+    {
+        "name": "SomaFM PopTron (US)",
+        "url": "https://ice2.somafm.com/poptron-128-mp3"
+    },
+    {
+        "name": "SomaFM Lush (US)",
+        "url": "https://ice6.somafm.com/lush-128-mp3"
+    },
+    {
+        "name": "SomaFM Space Station Soma (US)",
+        "url": "https://ice6.somafm.com/spacestation-128-aac"
+    },
+    {
+        "name": "Radio Paradise Main Mix (US)",
+        "url": "http://stream.radioparadise.com/aac-128"
+    },
+    {
+        "name": "Radio Paradise Mellow Mix (US)",
+        "url": "http://stream.radioparadise.com/mellow-320"
+    },
+    {
+        "name": "Energy Bremen NRJ (DE)",
+        "url": "http://stream.ffn.de/energybremen/mp3-192/livestream.mp3"
+    },
+    {
+        "name": "NRJ Hits (FR)",
+        "url": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj"
+    },
+    {
+        "name": "Los 40 (ES)",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3"
+    },
+    {
+        "name": "Los 40 Dance (ES)",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE.mp3"
+    },
+    {
+        "name": "Los 40 Urban (ES)",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3"
+    },
+    {
+        "name": "NPO Radio 2 (NL)",
+        "url": "https://icecast.omroep.nl/radio2-bb-mp3"
+    },
+    {
+        "name": "NPO 3FM (NL)",
+        "url": "https://icecast.omroep.nl/3fm-bb-mp3"
+    },
+    {
+        "name": "NPO 3FM Alternative (NL)",
+        "url": "http://icecast.omroep.nl/3fm-alternative-mp3"
+    },
+    {
+        "name": "Sveriges Radio P3 (SE)",
+        "url": "https://live1.sr.se/p3-mp3-96"
+    },
+    {
+        "name": "Radio Swiss Pop (CH)",
+        "url": "https://stream.srg-ssr.ch/srgssr/rsp/aac/192"
+    },
+    {
+        "name": "Radio Swiss Jazz (CH)",
+        "url": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192"
+    },
+    {
+        "name": "Radio Swiss Classic (CH)",
+        "url": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192"
+    },
+    {
+        "name": "Energy Zürich NRJ (CH)",
+        "url": "http://broadcast.infomaniak.ch/energyzuerich-high.mp3"
+    },
+    {
+        "name": "Lounge FM (UA)",
+        "url": "https://cast.mediaonline.net.ua/loungefm320"
+    },
+    {
+        "name": "Lounge FM Acoustic (UA)",
+        "url": "https://cast.mediaonline.net.ua/acoustic320"
+    },
+    {
+        "name": "Lounge FM Terrace (UA)",
+        "url": "https://cast.mediaonline.net.ua/terrace320"
+    },
+    {
+        "name": "Antenne Bayern Coffee Music (DE)",
+        "url": "https://mp3channels.webradio.de/coffee"
+    },
+    {
+        "name": "BBC World Service (UK)",
+        "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
+    },
+    {
+        "name": "Heart 80s (UK)",
+        "url": "https://media-ssl.musicradio.com/Heart80sMP3"
+    },
+    {
+        "name": "Heart 90s (UK)",
+        "url": "https://media-ssl.musicradio.com/Heart90sMP3"
+    },
+    {
+        "name": "Heart Dance (UK)",
+        "url": "https://media-ssl.musicradio.com/HeartDanceMP3"
+    },
+    {
+        "name": "Smooth Chill (UK)",
+        "url": "https://media-ssl.musicradio.com/ChillMP3"
+    },
+    {
+        "name": "Gold (UK)",
+        "url": "https://media-ssl.musicradio.com/GoldMP3"
+    },
+    {
+        "name": "Radio X (UK)",
+        "url": "http://icecast.thisisdax.com/RadioXUKMP3"
+    },
+    {
+        "name": "Bayern 3 (DE)",
+        "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid"
+    },
+    {
+        "name": "FluxFM (DE)",
+        "url": "https://streams.fluxfm.de/live/mp3-320/audio/"
+    },
+    {
+        "name": "FluxFM 70s (DE)",
+        "url": "https://streams.fluxfm.de/70er/mp3-320/audio/"
+    },
+    {
+        "name": "FluxFM Chillout (DE)",
+        "url": "https://streams.fluxfm.de/chillout/mp3-320/streams.fluxfm.de/"
+    },
+    {
+        "name": "Sunshine Live (DE)",
+        "url": "https://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/"
+    },
+    {
+        "name": "90s90s Hits (DE)",
+        "url": "https://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/"
+    }
 ]
