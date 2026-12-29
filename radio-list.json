@@ -204,6 +204,86 @@
         "url": "https://s1.slotex.pl:7350/stream/1/?sid=1"
     },
     {
+        "name": "Radio Białystok",
+        "url": "http://stream4.nadaje.com:15476/radiobialystok"
+    },
+    {
+        "name": "Radio Poznań",
+        "url": "http://stream4.nadaje.com:8578/poznan"
+    },
+    {
+        "name": "Radio Koszalin",
+        "url": "http://stream6.nadaje.com:8502/"
+    },
+    {
+        "name": "Radio Lublin",
+        "url": "https://streaming.radio.lublin.pl:8843/128k"
+    },
+    {
+        "name": "Radio Kielce",
+        "url": "https://streaming.g-news.pl:8030/rk2"
+    },
+    {
+        "name": "Radio Rzeszów",
+        "url": "https://streaming.g-news.pl:8040/rzeszow"
+    },
+    {
+        "name": "Radio Łódź",
+        "url": "http://217.113.224.171/RadioLodz-1.mp3"
+    },
+    {
+        "name": "Radio Gorzów",
+        "url": "http://stream02.radiogorzow.pl:10115/stream"
+    },
+    {
+        "name": "Kiss FM",
+        "url": "https://streaming.g-news.pl:8090/kissfm"
+    },
+    {
+        "name": "Radio Republika",
+        "url": "https://ssl-1.radiotvrepublika.pl:12698/stream"
+    },
+    {
+        "name": "Radio Kolor",
+        "url": "https://stream.rcs.revma.com/zbq79057xd3vv"
+    },
+    {
+        "name": "Radio Kapitał",
+        "url": "https://radiokapitalpl.out.airtime.pro/radiokapitalpl_a"
+    },
+    {
+        "name": "Radio Afera",
+        "url": "https://radio.afera.com.pl/afera128.mp3"
+    },
+    {
+        "name": "Akademickie Radio Luz",
+        "url": "http://stream.radioluz.pl:8000/luz_hifi.mp3"
+    },
+    {
+        "name": "Radio Sfera",
+        "url": "http://158.75.34.231:8000/sfera.mp3"
+    },
+    {
+        "name": "Akademickie Radio Centrum",
+        "url": "https://radio.centrum.fm/live"
+    },
+    {
+        "name": "Radio UWM FM",
+        "url": "http://213.184.18.156:8000/stream"
+    },
+    {
+        "name": "Radioparty.pl Vocal Trance",
+        "url": "http://s2.radioparty.pl:8025/vocaltrance"
+    },
+    {
+        "name": "Radioparty.pl Trance Party",
+        "url": "http://trance.radioparty.pl:8015/"
+    },
+    {
+        "name": "Radioparty.pl DJ Mixes",
+        "url": "http://djmixes.radioparty.pl:8035/"
+    },
+    {
         "name": "Capital FM London (UK)",
         "url": "http://media-ice.musicradio.com/CapitalMP3"
     },
@@ -386,5 +466,89 @@
     {
         "name": "90s90s Hits (DE)",
         "url": "https://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/"
+    },
+    {
+        "name": "SomaFM Drone Zone (US)",
+        "url": "https://ice1.somafm.com/dronezone-128-mp3"
+    },
+    {
+        "name": "SomaFM Dub Step Beyond (US)",
+        "url": "https://ice1.somafm.com/dubstep-128-mp3"
+    },
+    {
+        "name": "SomaFM Illinois Street Lounge (US)",
+        "url": "https://ice1.somafm.com/illstreet-128-mp3"
+    },
+    {
+        "name": "SomaFM Metal Detector (US)",
+        "url": "https://ice1.somafm.com/metal-128-mp3"
+    },
+    {
+        "name": "SomaFM Sonic Universe (US)",
+        "url": "https://ice1.somafm.com/sonicuniverse-128-mp3"
+    },
+    {
+        "name": "SomaFM Boot Liquor (US)",
+        "url": "https://ice1.somafm.com/bootliquor-128-mp3"
+    },
+    {
+        "name": "FluxFM Rock (DE)",
+        "url": "https://streams.fluxfm.de/rock/mp3-320/audio/"
+    },
+    {
+        "name": "FluxFM Jazz (DE)",
+        "url": "https://streams.fluxfm.de/jazz/mp3-320/audio/"
+    },
+    {
+        "name": "FluxFM Electro (DE)",
+        "url": "https://streams.fluxfm.de/electro/mp3-320/audio/"
+    },
+    {
+        "name": "90s90s Dance (DE)",
+        "url": "https://streams.90s90s.de/dance/mp3-192/streams.90s90s.de/"
+    },
+    {
+        "name": "90s90s Rock (DE)",
+        "url": "https://streams.90s90s.de/rock/mp3-192/streams.90s90s.de/"
+    },
+    {
+        "name": "NPO Radio 1 (NL)",
+        "url": "https://icecast.omroep.nl/radio1-bb-mp3"
+    },
+    {
+        "name": "NPO Radio 4 (NL)",
+        "url": "https://icecast.omroep.nl/radio4-bb-mp3"
+    },
+    {
+        "name": "Sveriges Radio P1 (SE)",
+        "url": "https://live1.sr.se/p1-mp3-96"
+    },
+    {
+        "name": "Sveriges Radio P2 (SE)",
+        "url": "https://live1.sr.se/p2-mp3-96"
+    },
+    {
+        "name": "SRF 1 (CH)",
+        "url": "https://stream.srg-ssr.ch/srgssr/srf1/aac/96"
+    },
+    {
+        "name": "SRF 3 (CH)",
+        "url": "https://stream.srg-ssr.ch/srgssr/srf3/aac/96"
+    },
+    {
+        "name": "Heart 70s (UK)",
+        "url": "https://media-ssl.musicradio.com/Heart70sMP3"
+    },
+    {
+        "name": "Capital Dance (UK)",
+        "url": "https://media-ssl.musicradio.com/CapitalDanceMP3"
+    },
+    {
+        "name": "Radio Paradise Rock Mix (US)",
+        "url": "http://stream.radioparadise.com/rock-320"
+    },
+    {
+        "name": "Cadena Dial (ES)",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3"
     }
 ]
